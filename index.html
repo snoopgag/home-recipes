@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Norwood Recipes · dinner planner & shopping list</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#5a1218" stroke="#cfe8f5" stroke-width="1.5"/>
+        <path d="M17 14 q-3 -4 0 -8 M24 14 q-3 -4 0 -8 M31 14 q-3 -4 0 -8" stroke="#f3ead6" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".7"/>
+        <rect x="10" y="17" width="28" height="4" rx="2" fill="#c9ecfb"/>
+        <path d="M12 21 H36 V31 Q36 36 31 36 H17 Q12 36 12 31Z" fill="#9fd6f0"/>
+        <path d="M24 33 C17 33 15 27 16 24 C21 24 24 27 24 33Z" fill="#5aa64a"/>
+        <path d="M24 33 C29 33 33 29 33 25 C28 25 24 28 24 33Z" fill="#3d8b37"/>
+        <path d="M8 40 Q24 36 40 40" stroke="#cfe8f5" stroke-width="3" opacity=".6" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Norwood Recipes</div>
+        <div class="brand-sub">Meal library, menu planner &amp; shopping list</div>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="#tonight">🍽️ Tonight</a>
+      <a href="#planner">🧮 Menu planner</a>
+      <a href="#plan">📅 Meal calendar</a>
+      <a href="#shop">🛒 Shopping list</a>
+      <a href="#recipes">📖 Recipe box</a>
+      <a href="#ideas">💡 Ideas for later</a>
+      <a href="#about">ℹ️ How it works</a>
+    </nav>
+  </header>
+
+  <main id="view" class="wrap"></main>
+
+  <footer class="foot wrap">
+    <span>Quantities scale to the servings you pick. Approve the shopping list, then ask Claude in the Norwood Recipes project to fill the New World cart.</span>
+    <span>Your recipes and plan are saved in this browser.</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/mob-saved.js"></script>
+  <script src="js/mob-ideas.js"></script>
+  <script src="js/mob-images.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/calendar.js"></script>
+</body>
+</html>
