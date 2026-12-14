@@ -46,3 +46,7 @@ Add your own on the page, or send Claude a screenshot, cookbook photo or Mob lin
 * `js/engine.js`: dates, scaling, unit merging and the shopping list
 * `js/app.js`: the screens
 * `js/calendar.js`: the interactive dinner calendar
+
+---
+
+© 2026 Art. All rights reserved. This code is not licensed for reuse, copying or redistribution.
